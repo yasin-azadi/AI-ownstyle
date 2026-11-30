@@ -1,0 +1,3 @@
+# Optional: only needed for LLM_PROVIDER=local (GGUF model file inside the project)
+-r requirements.txt
+llama-cpp-python>=0.2.80
